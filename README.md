@@ -9,3 +9,9 @@ python greet.py
 ```
 
 `greet.py` は名前を受け取り、挨拶を返す簡単なスクリプトです。
+
+## テスト
+
+```bash
+pytest test_greet.py
+```
